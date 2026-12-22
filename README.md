@@ -2,6 +2,9 @@
 
 A simple web app to manage vehicle rentals. It is a web version of a Java OOP mini project that I built with a classmate.
 
+## Live Demo
+[Open the website](https://santhini78.github.io/Vehicle-Rental-Management-System/)
+
 ## Features
 - View cars, bikes and vans with availability
 - Add customers
