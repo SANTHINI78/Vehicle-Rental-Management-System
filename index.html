@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vehicle Rental Management System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Vehicle Rental Management System</h1></header>
+<main>
+  <p id="message" role="status"></p>
+
+  <section><h2>Vehicles</h2><div id="vehicles"></div></section>
+
+  <section>
+    <h2>Add Customer</h2>
+    <form id="customerForm">
+      <input id="cid" type="number" min="1" placeholder="Customer ID" required>
+      <input id="cname" placeholder="Name" required>
+      <input id="cphone" type="tel" pattern="[0-9]{10}" placeholder="10-digit phone number" required>
+      <button>Add Customer</button>
+    </form>
+  </section>
+
+  <section>
+    <h2>Rent Vehicle</h2>
+    <form id="rentForm">
+      <select id="rentCustomer" required></select>
+      <select id="rentVehicle" required></select>
+      <input id="days" type="number" min="1" step="1" placeholder="Number of days" required>
+      <button>Rent</button>
+    </form>
+  </section>
+
+  <section><h2>Rental History</h2><div id="rentals"></div></section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
